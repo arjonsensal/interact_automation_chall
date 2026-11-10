@@ -7,7 +7,7 @@ The test simulates an end-to-end user journey on the Interact web application:
 *   Log in using valid user credentials
 *   Navigate through the profile menu to access the blog creation form
 *   Create a blog post with a dynamic title, content, and image upload
-*   Configure publishing and featured post settings (`Publish = Yes`, `Make Feature Post = Yes`)
+*   Configure publishing and featured post settings (`Publish = Yes`)
 *   Navigate to **All Posts** and validate that the newly created post, its content, and uploaded image are displayed accurately
 
 ## 🛠️ Framework and Dependencies
@@ -30,7 +30,7 @@ npx playwright install
 ```
 
 ## 🔐 Environment Configuration
-Create a `.env` file in the root directory to store sensitive data and environment variables (refer to `.env.example` if provided):
+Create a `.env` file in the root directory to store sensitive data and environment variables (refer to `.env.example`):
 ```env
 BASE_URL=https://jamesroberts-trial.interactgo.com/
 QA_USERNAME=<your-username>
@@ -58,6 +58,7 @@ To scale this framework, the following enhancements can be implemented:
 
 ## 📝 Feedback
 *   **Locators:** Locators field have different css formatting(ex. post title, content) causing to have multiple steps to add/fill a text. 
+*   **Feature:** Instruction mentions a feature option, but don't see it in the save dialog
 
 ## 🙋‍♂️ Author
 [Jose Arjon Sensal](https://www.linkedin.com/in/arjon-sensal-3b9507168)
