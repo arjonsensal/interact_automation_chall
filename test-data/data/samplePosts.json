@@ -1,0 +1,14 @@
+[
+  {
+    "title": "First Blog Post",
+    "description": "This is the description for the first blog post.",
+    "content": "This is the content of the first blog post. It contains detailed information about the topic discussed in the post.",
+    "image": "image1.png"
+  },
+  {
+    "title": "Second Blog Post",
+    "description": "This is the description for the second blog post.",
+    "content": "This is the content of the second blog post. It contains detailed information about the topic discussed in the post.",
+    "image": "image2.jpeg"
+  }
+]

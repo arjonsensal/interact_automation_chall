@@ -33,8 +33,8 @@ npx playwright install
 Create a `.env` file in the root directory to store sensitive data and environment variables (refer to `.env.example` if provided):
 ```env
 BASE_URL=https://jamesroberts-trial.interactgo.com/
-APP_USERNAME=qa-test-4
-APP_PASSWORD=qt4
+QA_USERNAME=<your-username>
+QA_PASSWORD=<your-password>
 ```
 
 ## ⚙️ Running
@@ -42,33 +42,22 @@ Run tests on the default browser (Chromium):
 ```bash
 npm run test
 ```
-Run tests on specific browsers:
-```bash
-npm run test-chromium
-```
-```bash
-npm run test-firefox
-```
-```bash
-npm run test-webkit
-```
 Run tests across all configured browsers:
 ```bash
 npm run test-all-browsers
 ```
 
 ## 📝 Assumptions & Limitations
-*   **Test Data Isolation:** Each test execution appends a unique timestamp or identifier to the blog post title to prevent naming collisions and ensure accurate verification in the **All Posts** feed.
-*   **Shared Environment:** Because the test runs against a shared trial instance (`jamesroberts-trial.interactgo.com`), feed ordering and post visibility may be affected if multiple users create or feature posts concurrently.
-*   **Sample Media:** A static sample image stored locally within the repository (e.g., `test-data/sample-image.jpg`) is used for file upload validation.
-*   **Cleanup:** Unless an API endpoint or UI delete flow is explicitly triggered in an `afterEach` hook, created blog posts persist in the trial environment.
+*   **Test Data Isolation:** Each test execution appends a unique identifier to the blog post title to prevent naming collisions and ensure accurate verification in the **All Posts** feed.
+*   **Sample Media:** A static sample image stored locally within the repository (e.g., `test-data/img/image1.jpg`) is used for file upload validation.
 
 ## 🚀 Extending the Framework
 To scale this framework, the following enhancements can be implemented:
-*   **Authentication State Reuse (`storageState`):** Save authenticated session cookies/tokens in a global setup script so subsequent tests bypass the UI login step, significantly reducing execution time.
-*   **API Integration for Setup & Teardown:** Leverage Playwright's `APIRequestContext` to seed prerequisite test data or delete created blog posts after test completion to keep the environment clean.
 *   **Data-Driven Testing & Factories:** Integrate external JSON/CSV datasets to dynamically generate varied test payloads (e.g., edge-case text lengths, different image formats).
+*   **Cleanup:** Unless an API endpoint or UI delete flow is explicitly triggered in an `afterEach` hook, created blog posts persist in the trial environment.
+
+## 📝 Feedback
+*   **Locators:** Locators field have different css formatting(ex. post title, content) causing to have multiple steps to add/fill a text. 
 
 ## 🙋‍♂️ Author
-
 [Jose Arjon Sensal](https://www.linkedin.com/in/arjon-sensal-3b9507168)

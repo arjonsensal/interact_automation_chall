@@ -1,0 +1,28 @@
+{
+  "name": "interact_automation_chall",
+  "version": "1.0.0",
+  "description": "The test simulates an end-to-end user journey on the Interact web application: *   Log in using valid user credentials *   Navigate through the profile menu to access the blog creation form *   Create a blog post with a dynamic title, content, and image upload *   Configure publishing and featured post settings (`Publish = Yes`, `Make Feature Post = Yes`) *   Navigate to **All Posts** and validate that the newly created post, its content, and uploaded image are displayed accurately",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test --grep=@test-1 --project=chromium",
+    "test-all-browsers": "npx playwright test --grep=@test-1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arjonsensal/interact_automation_chall.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/arjonsensal/interact_automation_chall/issues"
+  },
+  "homepage": "https://github.com/arjonsensal/interact_automation_chall#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
